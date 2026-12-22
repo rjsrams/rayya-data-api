@@ -1,0 +1,19 @@
+{
+  "name": "rayya-data-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "netlify build"
+  },
+  "dependencies": {
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "@x402/hono": "2.34.0",
+    "hono": "4.13.26"
+  },
+  "devDependencies": {
+    "netlify-cli": "^27.0.0"
+  }
+}
